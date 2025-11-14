@@ -1,0 +1,26 @@
+{
+    "name": "floodguard-backend",
+    "version": "0.1.0",
+    "type": "module",
+    "scripts": {
+        "dev": "nodemon src/index.js",
+        "start": "node src/index.js"
+    },
+    "dependencies": {
+        "@a2a-js/sdk": "^0.3.4",
+        "@dexwox-labs/a2a-node": "^0.x.x",
+        "@fastify/cors": "^8.5.0",
+        "@google/generative-ai": "^0.24.1",
+        "@kentandrian/google-adk": "^0.x.x",
+        "@prisma/client": "^5.18.0",
+        "axios": "^1.12.2",
+        "dotenv": "^16.4.5",
+        "fastify": "^4.29.1",
+        "socket.io": "^4.7.5",
+        "socket.io-client": "^4.7.5"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.7",
+        "prisma": "^5.18.0"
+    }
+}
